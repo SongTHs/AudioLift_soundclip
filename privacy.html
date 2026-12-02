@@ -24,10 +24,10 @@
 <body>
 
 <h1>AudioLift(오디오리프트) 개인정보처리방침</h1>
-<p class="updated">최종 수정일: 2026-11-02</p>
+<p class="updated">최종 수정일: 2026-12-02</p>
 
 <p>
-  AudioLift(이하 &quot;본 앱&quot;)는 휴대폰에 있는 동영상에서 오디오를 추출해 MP3 파일로 저장하는 앱입니다.
+  AudioLift(이하 &quot;본 앱&quot;)는 휴대폰에 있는 동영상에서 오디오를 추출하거나 마이크로 녹음해 MP3 파일로 저장하는 앱입니다.
   본 방침은 본 앱이 어떤 정보를 다루고, 어디에 저장하며, 언제 기기 밖으로 나가는지 설명합니다.
 </p>
 
@@ -54,6 +54,12 @@
     변환한 MP3는 사용자가 지울 때까지 기기에 남습니다. 앱을 삭제해도 이미 만든 MP3 파일은 자동으로 지워지지 않습니다.
   </li>
   <li>본 앱은 동영상을 내려받는 기능이 없으며, 이미 기기에 있는 동영상에서만 오디오를 추출합니다.</li>
+  <li>
+    <strong>녹음:</strong> 사용자가 녹음 화면에서 &quot;녹음 시작&quot;을 누를 때만 마이크를 사용합니다.
+    마이크 권한은 그때 처음 요청하며, 거부해도 앱의 다른 기능은 그대로 사용할 수 있습니다.
+    녹음은 기기 안에서 MP3로 변환되어 <code>Music/AudioLift</code> 폴더에 새 파일로 저장되며,
+    개발자나 광고 서비스를 포함해 어디에도 보내지 않습니다.
+  </li>
 </ul>
 
 <h2>2. 기기에 저장되는 정보</h2>
@@ -72,6 +78,11 @@
   <li>
     MP3를 재생하면 백그라운드 재생을 위해 알림(재생 컨트롤)이 표시됩니다. Android 13 이상에서는 알림 권한을 요청하며,
     거부해도 앱의 다른 기능은 그대로 사용할 수 있습니다.
+  </li>
+  <li>
+    녹음 중에는 화면을 끄거나 다른 앱으로 이동해도 녹음이 이어지도록 알림(경과 시간과 정지 버튼)이 계속 표시됩니다.
+    녹음 중이 아닐 때는 마이크를 사용하지 않습니다. 알림 권한을 거부해도 녹음은 되지만 알림이 보이지 않을 수 있으며,
+    이때도 기기의 마이크 사용 표시와 실행 중인 앱 목록으로 확인할 수 있습니다.
   </li>
 </ul>
 
@@ -132,10 +143,10 @@
 
 <div class="lang" lang="en">
   <h1>Privacy Policy — AudioLift</h1>
-  <p class="updated">Last updated: 2026-11-02</p>
+  <p class="updated">Last updated: 2026-12-02</p>
 
   <p>
-    AudioLift (&quot;the app&quot;) extracts the audio from videos on your phone and saves it as MP3 files.
+    AudioLift (&quot;the app&quot;) extracts the audio from videos on your phone, or records with the microphone, and saves it as MP3 files.
     This policy explains what the app handles, where it is stored, and when anything leaves your device.
   </p>
 
@@ -165,6 +176,12 @@
       you already created.
     </li>
     <li>The app cannot download videos. It only extracts audio from videos that are already on your device.</li>
+    <li>
+      <strong>Recording:</strong> The app uses the microphone only after you tap &quot;Start recording&quot; on the recording screen.
+      The app asks for microphone permission at that moment, and if you decline, the rest of the app still works.
+      The recording is turned into an MP3 on your device and saved as a new file in the <code>Music/AudioLift</code> folder.
+      It is not sent anywhere, including to the developer or to advertising services.
+    </li>
   </ul>
 
   <h2>2. Data stored on your device</h2>
@@ -183,6 +200,12 @@
     <li>
       Playing an MP3 shows a notification with playback controls so playback can continue in the background. On Android 13
       and later the app asks for notification permission; if you decline, the rest of the app still works.
+    </li>
+    <li>
+      While you record, a notification (elapsed time and a stop button) stays visible so recording can continue when the screen
+      is off or you switch to another app. The app does not use the microphone when you are not recording. If you decline
+      notification permission, recording still works but the notification may not be shown; your device's microphone indicator
+      and list of running apps still show it.
     </li>
   </ul>
 
